@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-multi-repo-cloner"
+version = "0.1.0"
+description = "A tool to clone multiple repositories concurrently"
+authors = [{name = "User", email = "deba.java@gmail.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "GitPython>=3.1.46",
+    "pyinstaller>=6.18.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
